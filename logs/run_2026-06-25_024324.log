@@ -1,0 +1,23 @@
+2026-06-25 02:43:24,262 - INFO - Starting Google Maps lead collection workflow
+2026-06-25 02:43:24,262 - INFO - Using input file: C:\Users\CaptainSinu\Desktop\cli\scrapper\googlemap\input\search.xlsx
+2026-06-25 02:43:24,468 - INFO - Loaded 4 queries
+2026-06-25 02:43:25,112 - INFO - Searching: debt companies in florida
+2026-06-25 02:44:32,303 - INFO - Scrolling the results list until the end is reached...
+2026-06-25 02:44:34,365 - INFO - Reached the end of the results list.
+2026-06-25 02:44:34,636 - INFO - Found 76 listings for query: debt companies in florida
+2026-06-25 02:47:59,855 - INFO - Searching: debt settlement companies in florida
+2026-06-25 02:49:05,904 - INFO - Scrolling the results list until the end is reached...
+2026-06-25 02:49:07,983 - INFO - Reached the end of the results list.
+2026-06-25 02:49:08,418 - INFO - Found 111 listings for query: debt settlement companies in florida
+2026-06-25 02:54:13,920 - INFO - Searching: debt relief companies in florida
+2026-06-25 02:55:22,937 - INFO - Scrolling the results list until the end is reached...
+2026-06-25 02:55:25,052 - INFO - Found 11 listings for query: debt relief companies in florida
+2026-06-25 02:55:50,512 - INFO - Searching: credit counseling companies florida
+2026-06-25 02:56:56,578 - INFO - Scrolling the results list until the end is reached...
+2026-06-25 02:56:58,696 - INFO - Found 11 listings for query: credit counseling companies florida
+2026-06-25 02:57:24,440 - INFO - Finished. Records written to C:\Users\CaptainSinu\Desktop\cli\scrapper\googlemap\output\GoogleMaps_2026-06-25_025724.xlsx
+2026-06-25 02:57:24,440 - INFO - Total businesses collected: 209
+2026-06-25 02:57:24,440 - INFO - Duplicate records removed: 64
+2026-06-25 02:57:24,440 - INFO - Failed listings: 0
+2026-06-25 02:57:24,440 - INFO - Final records: 145
+2026-06-25 02:57:24,440 - INFO - Log file: C:\Users\CaptainSinu\Desktop\cli\scrapper\googlemap\logs\run_2026-06-25_024324.log

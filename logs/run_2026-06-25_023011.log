@@ -1,0 +1,44 @@
+2026-06-25 02:30:11,730 - INFO - Starting Google Maps lead collection workflow
+2026-06-25 02:30:11,730 - INFO - Using input file: C:\Users\CaptainSinu\Desktop\cli\scrapper\googlemap\input\search.xlsx
+2026-06-25 02:30:13,809 - INFO - Loaded 4 queries
+2026-06-25 02:30:15,253 - INFO - Searching: debt companies in florida
+2026-06-25 02:31:22,706 - INFO - Scrolling the results list until the end is reached...
+2026-06-25 02:31:24,876 - INFO - Found 11 listings for query: debt companies in florida
+2026-06-25 02:31:51,817 - INFO - Searching: debt settlement companies in florida
+2026-06-25 02:32:58,100 - INFO - Scrolling the results list until the end is reached...
+2026-06-25 02:33:00,211 - INFO - Found 11 listings for query: debt settlement companies in florida
+2026-06-25 02:33:25,916 - INFO - Searching: debt relief companies in florida
+2026-06-25 02:34:31,969 - INFO - Scrolling the results list until the end is reached...
+2026-06-25 02:34:34,080 - INFO - Found 10 listings for query: debt relief companies in florida
+2026-06-25 02:34:57,113 - INFO - Searching: credit counseling companies florida
+2026-06-25 02:36:03,393 - INFO - Scrolling the results list until the end is reached...
+2026-06-25 02:36:05,470 - INFO - Reached the end of the results list.
+2026-06-25 02:36:06,122 - INFO - Found 117 listings for query: credit counseling companies florida
+2026-06-25 02:41:21,683 - WARNING - Failed to process listing https://www.google.com/maps/place/Start+Fresh+Finance+LLC/data=!4m7!3m6!1s0x88dd3927c6d675b7:0x96130ef102354b4b!8m2!3d28.0442779!4d-81.9564427!16s%2Fg%2F11rb5zhyyj!19sChIJt3XWxic53YgRS0s1AvEOE5Y: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff780453fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff780454000+14980]
+	chromedriver!(No symbol) [0x7ff77ff9793d]
+	chromedriver!(No symbol) [0x7ff77fff1aad]
+	chromedriver!(No symbol) [0x7ff77fff1dac]
+	chromedriver!(No symbol) [0x7ff7800427d7]
+	chromedriver!(No symbol) [0x7ff78003f39b]
+	chromedriver!(No symbol) [0x7ff77ffe401c]
+	chromedriver!(No symbol) [0x7ff77ffe4f43]
+	chromedriver!GetHandleVerifier [0x7ff780a37591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff780a31902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff780a57115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff780471dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff78047a82c+3b1ac]
+	chromedriver!GetHandleVerifier [0x7ff78045d744+1e0c4]
+	chromedriver!GetHandleVerifier [0x7ff78045d8d4+1e254]
+	chromedriver!GetHandleVerifier [0x7ff780441447+1dc7]
+	KERNEL32!BaseThreadInitThunk [0x7ffb36ede957+17]
+	ntdll!RtlUserThreadStart [0x7ffb37de7c1c+2c]
+
+2026-06-25 02:41:51,236 - INFO - Finished. Records written to C:\Users\CaptainSinu\Desktop\cli\scrapper\googlemap\output\GoogleMaps_2026-06-25_024151.xlsx
+2026-06-25 02:41:51,236 - INFO - Total businesses collected: 148
+2026-06-25 02:41:51,236 - INFO - Duplicate records removed: 37
+2026-06-25 02:41:51,237 - INFO - Failed listings: 1
+2026-06-25 02:41:51,237 - INFO - Final records: 111
+2026-06-25 02:41:51,237 - INFO - Log file: C:\Users\CaptainSinu\Desktop\cli\scrapper\googlemap\logs\run_2026-06-25_023011.log

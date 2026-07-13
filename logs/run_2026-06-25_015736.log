@@ -1,0 +1,6 @@
+2026-06-25 01:57:36,649 - INFO - Starting Google Maps lead collection workflow
+2026-06-25 01:57:36,649 - INFO - Using input file: C:\Users\CaptainSinu\Desktop\cli\scrapper\googlemap\input\search.xlsx
+2026-06-25 01:57:36,986 - INFO - Loaded 4 queries
+2026-06-25 01:57:37,793 - INFO - Searching: debt companies in florida
+2026-06-25 01:58:45,697 - INFO - Scrolling the results list until the end is reached...
+2026-06-25 01:58:47,924 - INFO - Found 11 listings for query: debt companies in florida

@@ -1,0 +1,120 @@
+2026-06-25 01:55:03,025 - INFO - Starting Google Maps lead collection workflow
+2026-06-25 01:55:03,025 - INFO - Using input file: C:\Users\CaptainSinu\Desktop\cli\scrapper\googlemap\input\search.xlsx
+2026-06-25 01:55:03,483 - INFO - Loaded 4 queries
+2026-06-25 01:55:12,667 - INFO - Searching: debt companies in florida
+2026-06-25 01:55:37,207 - ERROR - Failed to process query 'debt companies in florida': Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x72a543+103f3]
+	chromedriver!GetHandleVerifier [0x72a584+10434]
+	chromedriver!(No symbol) [0x52a700]
+	chromedriver!(No symbol) [0x573bab]
+	chromedriver!(No symbol) [0x573dcb]
+	chromedriver!(No symbol) [0x5b5b32]
+	chromedriver!(No symbol) [0x596114]
+	chromedriver!(No symbol) [0x5b339a]
+	chromedriver!(No symbol) [0x595e66]
+	chromedriver!(No symbol) [0x569159]
+	chromedriver!(No symbol) [0x569f24]
+	chromedriver!GetHandleVerifier [0x9b4bba+29aa6a]
+	chromedriver!GetHandleVerifier [0x9b0119+295fc9]
+	chromedriver!GetHandleVerifier [0x9d103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x7437f6+296a6]
+	chromedriver!GetHandleVerifier [0x74a91d+307cd]
+	chromedriver!GetHandleVerifier [0x732d18+18bc8]
+	chromedriver!GetHandleVerifier [0x732ec5+18d75]
+	chromedriver!GetHandleVerifier [0x71c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x76535d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7783e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7783e0b1+231]
+Traceback (most recent call last):
+  File "C:\Users\CaptainSinu\Desktop\cli\scrapper\googlemap\google_maps_scraper.py", line 290, in main
+    search_google_maps(driver, query, logger)
+  File "C:\Users\CaptainSinu\Desktop\cli\scrapper\googlemap\google_maps_scraper.py", line 105, in search_google_maps
+    search_box = wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, 'input[aria-label="Search Google Maps"]')))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CaptainSinu\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x72a543+103f3]
+	chromedriver!GetHandleVerifier [0x72a584+10434]
+	chromedriver!(No symbol) [0x52a700]
+	chromedriver!(No symbol) [0x573bab]
+	chromedriver!(No symbol) [0x573dcb]
+	chromedriver!(No symbol) [0x5b5b32]
+	chromedriver!(No symbol) [0x596114]
+	chromedriver!(No symbol) [0x5b339a]
+	chromedriver!(No symbol) [0x595e66]
+	chromedriver!(No symbol) [0x569159]
+	chromedriver!(No symbol) [0x569f24]
+	chromedriver!GetHandleVerifier [0x9b4bba+29aa6a]
+	chromedriver!GetHandleVerifier [0x9b0119+295fc9]
+	chromedriver!GetHandleVerifier [0x9d103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x7437f6+296a6]
+	chromedriver!GetHandleVerifier [0x74a91d+307cd]
+	chromedriver!GetHandleVerifier [0x732d18+18bc8]
+	chromedriver!GetHandleVerifier [0x732ec5+18d75]
+	chromedriver!GetHandleVerifier [0x71c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x76535d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7783e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7783e0b1+231]
+
+2026-06-25 01:55:37,221 - INFO - Searching: debt settlement companies in florida
+2026-06-25 01:56:01,167 - ERROR - Failed to process query 'debt settlement companies in florida': Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x72a543+103f3]
+	chromedriver!GetHandleVerifier [0x72a584+10434]
+	chromedriver!(No symbol) [0x52a700]
+	chromedriver!(No symbol) [0x573bab]
+	chromedriver!(No symbol) [0x573dcb]
+	chromedriver!(No symbol) [0x5b5b32]
+	chromedriver!(No symbol) [0x596114]
+	chromedriver!(No symbol) [0x5b339a]
+	chromedriver!(No symbol) [0x595e66]
+	chromedriver!(No symbol) [0x569159]
+	chromedriver!(No symbol) [0x569f24]
+	chromedriver!GetHandleVerifier [0x9b4bba+29aa6a]
+	chromedriver!GetHandleVerifier [0x9b0119+295fc9]
+	chromedriver!GetHandleVerifier [0x9d103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x7437f6+296a6]
+	chromedriver!GetHandleVerifier [0x74a91d+307cd]
+	chromedriver!GetHandleVerifier [0x732d18+18bc8]
+	chromedriver!GetHandleVerifier [0x732ec5+18d75]
+	chromedriver!GetHandleVerifier [0x71c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x76535d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7783e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7783e0b1+231]
+Traceback (most recent call last):
+  File "C:\Users\CaptainSinu\Desktop\cli\scrapper\googlemap\google_maps_scraper.py", line 290, in main
+    search_google_maps(driver, query, logger)
+  File "C:\Users\CaptainSinu\Desktop\cli\scrapper\googlemap\google_maps_scraper.py", line 105, in search_google_maps
+    search_box = wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, 'input[aria-label="Search Google Maps"]')))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CaptainSinu\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x72a543+103f3]
+	chromedriver!GetHandleVerifier [0x72a584+10434]
+	chromedriver!(No symbol) [0x52a700]
+	chromedriver!(No symbol) [0x573bab]
+	chromedriver!(No symbol) [0x573dcb]
+	chromedriver!(No symbol) [0x5b5b32]
+	chromedriver!(No symbol) [0x596114]
+	chromedriver!(No symbol) [0x5b339a]
+	chromedriver!(No symbol) [0x595e66]
+	chromedriver!(No symbol) [0x569159]
+	chromedriver!(No symbol) [0x569f24]
+	chromedriver!GetHandleVerifier [0x9b4bba+29aa6a]
+	chromedriver!GetHandleVerifier [0x9b0119+295fc9]
+	chromedriver!GetHandleVerifier [0x9d103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x7437f6+296a6]
+	chromedriver!GetHandleVerifier [0x74a91d+307cd]
+	chromedriver!GetHandleVerifier [0x732d18+18bc8]
+	chromedriver!GetHandleVerifier [0x732ec5+18d75]
+	chromedriver!GetHandleVerifier [0x71c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x76535d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7783e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7783e0b1+231]
+
+2026-06-25 01:56:01,168 - INFO - Searching: debt relief companies in florida
